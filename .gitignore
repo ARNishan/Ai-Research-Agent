@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 handover.md
 run_log_web.txt
+debug_pages/
+run_log*.txt
+documents/
